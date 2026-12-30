@@ -1,0 +1,4636 @@
+{
+  "profile_name": "onewifi_basic",
+  "wifi_hal_add_station_bridge": {
+    "L2 test api inputs": {
+      "dedicated_lab": false,
+      "management_peer": null,
+      "supported": {"wlan0": null, "wlan1": null},
+      "traffic": {},
+      "traffic_duration": 5,
+      "capture_warmup": 2,
+      "capture_duration": 15,
+      "minimum_received_bytes": 1024,
+      "cases": [
+        {"Case_ID": 1, "name": "Functional Station Bridge Addition"},
+        {"Case_ID": 2, "name": "Packet Capture and Traffic Forwarding Validation"},
+        {"Case_ID": 3, "name": "Multi-Bridge Environment Validation"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "is_db_upgrade_required": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "reboot_evidence_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "correlation"},
+        {"Case_ID": 3, "scenario": "reboot"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "nvram_get_radio_enable_status": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "restart_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "dual-band"},
+        {"Case_ID": 3, "scenario": "persistence"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "nvram_get_default_password": {
+    "L2 test api inputs": {
+      "dut_python": "python3",
+      "observe_command": null,
+      "restart_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "factory"},
+        {"Case_ID": 3, "scenario": "configuration"},
+        {"Case_ID": 4, "scenario": "persistence"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "nvram_get_mgmt_frame_power_control": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "restart_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "dual-band"},
+        {"Case_ID": 3, "scenario": "persistence"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "nvram_get_current_ssid": {
+    "L2 test api inputs": {
+      "dut_python": "python3",
+      "observe_command": null,
+      "snapshot_command": null,
+      "update_command": null,
+      "restore_command": null,
+      "restart_command": null,
+      "target_ssid": "HomeWiFi_L2_Current",
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "multi-vap"},
+        {"Case_ID": 3, "scenario": "configuration"},
+        {"Case_ID": 4, "scenario": "persistence"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "nvram_get_current_password": {
+    "L2 test api inputs": {
+      "dut_python": "python3",
+      "observe_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "multi-vap"},
+        {"Case_ID": 3, "scenario": "runtime"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_get_default_wps_pin": {
+    "L2 test api inputs": {
+      "dut_python": "python3",
+      "observe_command": null,
+      "monitor_interface": null,
+      "probe_command": null,
+      "probe_client_mac": null,
+      "capture_duration": 12,
+      "capture_warmup": 2,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "beacon"},
+        {"Case_ID": 3, "scenario": "probe"},
+        {"Case_ID": 4, "scenario": "factory"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_get_default_ssid": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "multi-vap"},
+        {"Case_ID": 3, "scenario": "factory"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_get_default_keypassphrase": {
+    "L2 test api inputs": {
+      "dut_python": "python3",
+      "observe_command": null,
+      "snapshot_command": null,
+      "prepare_command": null,
+      "restore_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "security-modes"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_get_default_country_code": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "format_pattern": "[A-Z]{2}",
+      "boot_max_uptime_seconds": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "format"},
+        {"Case_ID": 3, "scenario": "boot"}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_getRadioTemperature": {
+    "L2 test api inputs": {
+      "sensor_commands": {"0": null, "1": null, "2": null},
+      "hal_units_per_c": null,
+      "tolerance_c": null,
+      "minimum_c": null,
+      "maximum_c": null,
+      "cases": [
+        {"Case_ID": 1, "radio_index": 0, "band": 1, "channel": null},
+        {"Case_ID": 2, "radio_index": 0, "band": 1, "channel": 6},
+        {"Case_ID": 3, "radio_index": 1, "band": 2, "channel": 36},
+        {"Case_ID": 4, "radio_index": 2, "band": 16, "channel": null}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_anqpSendResponse": {
+    "L2 test api inputs": {
+      "monitor_interfaces": {"0": null},
+      "request_command": null,
+      "onewifi_readback_command": null,
+      "request_capture_duration": 1,
+      "capture_duration": 10,
+      "capture_warmup": 0.2,
+      "venue_data": "000006656e674c6162",
+      "passpoint_element": null,
+      "cases": [
+        {"Case_ID": 1, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:01", "token": 1},
+        {"Case_ID": 2, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:08", "token": 8},
+        {"Case_ID": 3, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:0D", "token": 13},
+        {"Case_ID": 4, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:0E", "token": 14}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_sendActionFrameExt": {
+    "L2 test api inputs": {
+      "client_macs": {"0": null, "1": null},
+      "monitor_interfaces": {"0": null, "1": null},
+      "frame_format": "full",
+      "frame_length": 128,
+      "wait_ms": 100,
+      "public_category": 4,
+      "vendor_action": 9,
+      "test_vendor_oui": "020000",
+      "test_vendor_type": 1,
+      "capture_duration": 10,
+      "capture_warmup": 2,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "targets": [{"radio_index": 0, "ap_index": 0, "frequency": 2437}], "capture": false},
+        {"Case_ID": 2, "scenario": "dual-band", "targets": [{"radio_index": 0, "ap_index": 0, "frequency": 2437}, {"radio_index": 1, "frequency": 5180}], "capture": true},
+        {"Case_ID": 3, "scenario": "capture", "targets": [{"radio_index": 0, "ap_index": 0, "frequency": 2437}], "capture": true}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_getRadioTrafficStats2": {
+    "L2 test api inputs": {
+      "server_port": 5201,
+      "minimum_received_bytes": 1024,
+      "minimum_counter_byte_ratio": 0.8,
+      "udp_bitrate": "10M",
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indices": [0]},
+        {"Case_ID": 2, "scenario": "dual-band", "radio_indices": [0, 1]},
+        {"Case_ID": 3, "scenario": "multi-client", "radio_indices": [0], "client_macs": [], "minimum_clients": 2, "duration": 10, "rounds": 1, "protocols": ["TCP", "UDP"], "minimum_mbps": 0},
+        {"Case_ID": 4, "scenario": "high-throughput", "radio_indices": [1], "client_macs": [], "minimum_clients": 1, "duration": 20, "rounds": 2, "protocols": ["TCP"], "minimum_mbps": 100}
+      ]
+    },
+    "L1 test api inputs": {}
+  },
+  "wifi_hal_getRadioVapInfoMap": {
+    "L2 test api inputs": {
+      "input_case_id": 1,
+      "radio_index": 0,
+      "cases": [
+        {
+          "Case_ID": 1,
+          "scenario": "functional",
+          "min_vaps": 1,
+          "required_vaps": ["private_ssid_2g"]
+        },
+        {
+          "Case_ID": 2,
+          "scenario": "multiple",
+          "min_vaps": 2,
+          "required_vaps": ["private_ssid_2g", "mesh_backhaul_2g"]
+        }
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["radio_indices", "clients"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 1, "id": "valid-indices-0-1-2", "parameters": {"radio_indices": [0, 1, 2]}},
+        {"Case_ID": 3, "id": "one-client-connected", "parameters": {"clients": ["sta1"]}}
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 2, "id": "negative-index-error", "parameters": {"radio_indices": [-1]}},
+        {"Case_ID": 4, "id": "null-map-error", "parameters": {"radio_indices": [0], "output_pointer": "NULL"}, "expected": {"expected_status": -4}}
+      ]
+    },
+    "remote_hardware": {
+      "enabled": true,
+      "radio_index": 0,
+      "ssid": "SKYJHJBN",
+      "passphrase_env": "DUT_TEST_AP_PASSWORD"
+    }
+    }
+  },
+  "wifi_hal_setNeighborReports": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "request_command": null,
+      "station_mac": null,
+      "monitor_interfaces": {"0": null},
+      "capture_duration": 15,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "ap_index": 0, "neighbors": [
+          {"bssid": null, "info": 0, "operating_class": 81, "channel": 1, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 81, "channel": 6, "phy_type": 9}
+        ]},
+        {"Case_ID": 2, "scenario": "single-5g", "ap_index": 0, "neighbors": [
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 36, "phy_type": 9}
+        ]},
+        {"Case_ID": 3, "scenario": "multiple-capture", "ap_index": 0, "neighbors": [
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 36, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 40, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 44, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 48, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 115, "channel": 36, "phy_type": 9}
+        ]},
+        {"Case_ID": 4, "scenario": "neighbors-2g-capture", "ap_index": 0, "neighbors": [
+          {"bssid": null, "info": 0, "operating_class": 81, "channel": 1, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 81, "channel": 6, "phy_type": 9},
+          {"bssid": null, "info": 0, "operating_class": 81, "channel": 11, "phy_type": 9}
+        ]}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["ap_index", "count", "macs", "channels", "info", "op_class", "phy"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": 0, "count": 1, "macs": "66:55:44:33:22:11", "channels": 11, "info": 1, "op_class": 81, "phy": 9}},
+        {"Case_ID": 2, "parameters": {"ap_index": 0, "count": 1, "macs": "11:22:33:44:55:66", "channels": 11, "info": 0, "op_class": 81, "phy": 9}},
+        {"Case_ID": 5, "parameters": {"ap_index": 23, "count": 1, "macs": "66:55:44:33:22:11", "channels": 11, "info": 1, "op_class": 81, "phy": 9}}
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 3, "parameters": {"ap_index": -1, "count": 1, "macs": "66:55:44:33:22:11", "channels": 11, "info": 1, "op_class": 81, "phy": 9}},
+        {"Case_ID": 4, "parameters": {"ap_index": -1, "count": 1, "macs": "11:22:33:44:55:66", "channels": 11, "info": 0, "op_class": 81, "phy": 9}},
+        {"Case_ID": 6, "parameters": {"ap_index": 0, "count": 1, "macs": "NULL", "channels": 11, "info": 1, "op_class": 81, "phy": 9}, "expected": {"expected_status": -4}},
+        {"Case_ID": 7, "parameters": {"ap_index": 24, "count": 1, "macs": "66:55:44:33:22:11", "channels": 11, "info": 1, "op_class": 81, "phy": 9}}
+      ]
+    }
+    }
+  },
+  "wifi_hal_configNeighborReports": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "request_command": null,
+      "station_mac": null,
+      "monitor_interfaces": {"0": null},
+      "expected_neighbors": {"0": []},
+      "capture_duration": 15,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indexes": [0], "enable": true, "auto_resp": true},
+        {"Case_ID": 2, "scenario": "dual-band", "radio_indexes": [0, 1], "enable": true, "auto_resp": true},
+        {"Case_ID": 3, "scenario": "capture", "radio_indexes": [0], "enable": true, "auto_resp": true}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["ap_index", "enable", "auto_resp"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 4, "parameters": {"ap_index": 0, "enable": 1, "auto_resp": 1}},
+        {"Case_ID": 109, "parameters": {"ap_index": 23, "enable": 1, "auto_resp": 1}},
+        {"Case_ID": 110, "parameters": {"ap_index": 0, "enable": 1, "auto_resp": 0}},
+        {"Case_ID": 111, "parameters": {"ap_index": 23, "enable": 1, "auto_resp": 0}},
+        {"Case_ID": 112, "parameters": {"ap_index": 0, "enable": 0, "auto_resp": 1}},
+        {"Case_ID": 113, "parameters": {"ap_index": 23, "enable": 0, "auto_resp": 1}}
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 6, "parameters": {"ap_index": 24, "enable": 1, "auto_resp": 1}}
+      ]
+    }
+    }
+  },
+  "enablePassPointSettings": {
+    "L2 test api inputs": {
+      "configuration": {"ap_index": 0, "passpoint_enable": 1, "downstream_disable": 0, "p2p_disable": 0, "layer2_tif": 1},
+      "readback_command": null,
+      "client_macs": [],
+      "server_port": 5201,
+      "traffic_duration": 12,
+      "traffic_warmup": 2,
+      "association_interval": 0.5,
+      "minimum_received_bytes": 1024,
+      "minimum_interval_bytes": 1,
+      "maximum_missing_samples": 0,
+      "monitor_interfaces": {"0": null},
+      "request_command": null,
+      "station_mac": null,
+      "expected_elements": null,
+      "capture_duration": 15,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "runtime"},
+        {"Case_ID": 3, "scenario": "capture"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["ap_index", "passpoint_enable", "downstream_disable", "p2p_disable", "layer2_tif"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": 0, "passpoint_enable": 1, "downstream_disable": 1, "p2p_disable": 1, "layer2_tif": 1}},
+        {"Case_ID": 2, "parameters": {"ap_index": 1, "passpoint_enable": 1, "downstream_disable": 1, "p2p_disable": 1, "layer2_tif": 1}},
+        {"Case_ID": 3, "parameters": {"ap_index": 2, "passpoint_enable": 1, "downstream_disable": 1, "p2p_disable": 1, "layer2_tif": 1}},
+        {"Case_ID": 4, "parameters": {"ap_index": 0, "passpoint_enable": 0, "downstream_disable": 0, "p2p_disable": 0, "layer2_tif": 0}},
+        {"Case_ID": 5, "parameters": {"ap_index": 1, "passpoint_enable": 0, "downstream_disable": 0, "p2p_disable": 0, "layer2_tif": 0}},
+        {"Case_ID": 6, "parameters": {"ap_index": 2, "passpoint_enable": 0, "downstream_disable": 0, "p2p_disable": 0, "layer2_tif": 0}}
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": -1, "passpoint_enable": 1, "downstream_disable": 1, "p2p_disable": 1, "layer2_tif": 1}}
+      ]
+    }
+    }
+  },
+  "wifi_getRadioChannelStats": {
+    "L2 test api inputs": {
+      "traffic": {
+        "server_mac": null,
+        "server_port": 5201,
+        "duration": 10,
+        "udp_bitrate": "10M",
+        "activity_counters_supported": null,
+        "minimum_received_bytes": 1024
+      },
+      "cases": [
+        {"Case_ID": 1, "radio_index": 0, "scenario": "functional", "array_size": 16, "channels": null},
+        {"Case_ID": 2, "radio_index": 0, "scenario": "2g", "array_size": 3, "channels": [1, 6, 11]},
+        {"Case_ID": 3, "radio_index": 1, "scenario": "5g", "array_size": 4, "channels": [36, 44, 149, 157]},
+        {"Case_ID": 4, "radio_index": 0, "scenario": "multiple", "array_size": 8, "channels": null},
+        {"Case_ID": 5, "radio_index": 0, "scenario": "traffic", "array_size": 1, "channels": null}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_getRadioChannelStats",
+    "description": "DUT getter with allocated input/output channel statistics array. chan_list seeds channel numbers and determines array_size. Expected statistics are exact snapshots supplied from the DUT and may change between runs.",
+    "_comment": {
+      "description": "User-provided radio/channel reference only; not used for test validation.",
+      "radios": [
+        {
+          "radio_index": 0,
+          "band": "2.4 GHz",
+          "valid_channels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+        },
+        {
+          "radio_index": 1,
+          "band": "5 GHz",
+          "valid_channels": [36, 40, 44, 48, 149, 153, 157, 161]
+        },
+        {
+          "radio_index": 2,
+          "band": "6 GHz",
+          "valid_channels_example": [1, 5, 9, 13, 17, 21],
+          "note": "Partial list: [1, 5, 9, 13, 17, 21, ...]."
+        }
+      ]
+    },
+    "cases": [
+      {
+        "case_type": "valid",
+        "case_id": 1,
+        "radio_index": 0,
+        "chan_list": "1",
+        "expected": {
+          "expected_status": 0, "count": 1,
+          "channels": [
+            {"number": 1, "noise": -81, "utilization": 97, "total": 365324, "busy": 311841}
+          ]
+        }
+      },
+      {
+        "case_type": "valid",
+        "case_id": 2,
+        "radio_index": 1,
+        "chan_list": "36",
+        "expected": {
+          "expected_status": 0, "count": 1,
+          "channels": [
+            {"number": 36, "noise": -93, "utilization": 72, "total": 38042597385, "busy": 18394429787}
+          ]
+        }
+      },
+      {
+        "case_type": "valid",
+        "case_id": 3,
+        "radio_index": 2,
+        "chan_list": "5",
+        "expected": {
+          "expected_status": 0, "count": 1,
+          "channels": [
+            {"number": 5, "noise": -86, "utilization": 1, "total": 38190498474, "busy": 373117729}
+          ]
+        }
+      },
+      {
+        "case_type": "valid",
+        "case_id": 5,
+        "radio_index": 0,
+        "chan_list": "1,6,11",
+        "expected": {
+          "expected_status": 0, "count": 3,
+          "channels": [
+            {"number": 1, "noise": -81, "utilization": 97, "total": 365324, "busy": 311841},
+            {"number": 6, "noise": -92, "utilization": 93, "total": 331187, "busy": 299895},
+            {"number": 11, "noise": -93, "utilization": 68, "total": 38749864280, "busy": 31179229358}
+          ]
+        }
+      },
+      {
+        "case_type": "invalid",
+        "case_id": 4,
+        "radio_index": -1,
+        "chan_list": "5",
+        "expected": {
+          "expected_status": -1
+        }
+      },
+      {
+        "case_type": "invalid",
+        "case_id": 6,
+        "radio_index": 0,
+        "chan_list": "1",
+        "output_pointer": "NULL",
+        "expected": {
+          "expected_status": -4
+        }
+      }
+    ]
+    }
+  },
+  "wifi_getApAssociatedDeviceDiagnosticResult3": {
+    "L1 test api inputs": {
+    "columns": ["ap_index", "associated_dev_array", "output_array_size"],
+    "valid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": 0, "associated_dev_array": "&associated_dev_array", "output_array_size": 0}},
+        {"Case_ID": 2, "parameters": {"ap_index": 23, "associated_dev_array": "&associated_dev_array", "output_array_size": 0}}
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": -1, "associated_dev_array": "NULL", "output_array_size": 0}, "expected": {"expected_status": -4}},
+        {"Case_ID": 2, "parameters": {"ap_index": 24, "associated_dev_array": "&associated_dev_array", "output_array_size": null}, "expected": {"expected_status": -4}},
+        {"Case_ID": 3, "parameters": {"ap_index": 0, "associated_dev_array": "NULL", "output_array_size": 0}, "expected": {"expected_status": -4}},
+        {"Case_ID": 4, "parameters": {"ap_index": 0, "associated_dev_array": "&associated_dev_array", "output_array_size": null}, "expected": {"expected_status": -4}}
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_mgmt_frame_callbacks_register": {
+    "L1 test api inputs": {
+    "api": "wifi_hal_mgmt_frame_callbacks_register",
+    "description": "Register a non-NULL wifi_receivedMgmtFrame_callback using callback=ENABLE, like station-mode callback registration. This API returns INT: require status 0 on successful registration. Registration only; callback delivery is not exercised.",
+    "cases": [
+      {
+        "case_type": "valid",
+        "case_id": 27,
+        "name": "register-success",
+        "callback": "ENABLE",
+        "expected": {"expected_status": 0}
+      },
+      {
+        "case_type": "valid",
+        "case_id": 28,
+        "name": "register-valid-status-success",
+        "callback": "ENABLE",
+        "expected": {"expected_status": 0}
+      }
+    ]
+    }
+  },
+  "wifi_hal_getNeighboringWiFiStatus": {
+    "L2 test api inputs": {
+      "scan_interfaces": {"0": null, "1": null},
+      "scan_timeout": 60,
+      "rssi_tolerance_db": 15,
+      "minimum_signal_dbm": -80,
+      "minimum_rssi_spread_db": 6,
+      "minimum_stable_neighbors": 2,
+      "minimum_stable_coverage": 1.0,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indices": [0], "channels": {"0": [1, 6, 11]}},
+        {"Case_ID": 2, "scenario": "dual-band", "radio_indices": [0, 1]},
+        {"Case_ID": 3, "scenario": "channels", "radio_indices": [0, 1], "channels": {"0": [1, 6, 11], "1": [36, 44, 149]}},
+        {"Case_ID": 4, "scenario": "rssi", "radio_indices": [0]},
+        {"Case_ID": 5, "scenario": "consistency", "radio_indices": [0]}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_getNeighboringWiFiStatus",
+    "description": "DUT getter: radio_index is the only input. neighbor_ap_array and output_array_size are output parameters supplied by the dispatcher. Counts and neighbor fields come from the DUT; an empty array is valid. The local mock does not implement this API.",
+    "cases": [
+      {
+        "case_type": "valid",
+        "case_id": 1,
+        "radio_index": 0,
+        "expected": {"expected_status": 0}
+      },
+      {
+        "case_type": "valid",
+        "case_id": 2,
+        "radio_index": 1,
+        "expected": {"expected_status": 0}
+      },
+      {
+        "case_type": "valid",
+        "case_id": 3,
+        "radio_index": 2,
+        "expected": {"expected_status": 0}
+      },
+      {
+        "case_type": "invalid",
+        "case_id": 4,
+        "radio_index": -1,
+        "expected": {"expected_status": -4}
+      },
+      {
+        "case_type": "invalid",
+        "case_id": 5,
+        "radio_index": 0,
+        "output_pointer": "NULL_ARRAY",
+        "expected": {"expected_status": -4}
+      },
+      {
+        "case_type": "invalid",
+        "case_id": 6,
+        "radio_index": 0,
+        "output_pointer": "NULL_COUNT",
+        "expected": {"expected_status": -4}
+      }
+    ]
+    }
+  },
+  "nvram_get_vap_enable_status": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "restart_command": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "multi-vap"},
+        {"Case_ID": 3, "scenario": "configuration"},
+        {"Case_ID": 4, "scenario": "persistence"}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "nvram_get_vap_enable_status",
+    "notes": [
+      "Mock cases retain their synthetic Python expectations.",
+      "Remote cases 1, 3, 7 and 4 are skipped until configured from independently verified DUT interface-map data.",
+      "Replace each null case with vap_index, expected_status and expected_value. Successful expected_value must be a JSON boolean.",
+      "Case 4 must use an index verified absent from the DUT map, not the mock-only boundary 9.",
+      "Getter calls use valid boolean output storage; NULL and empty output-pointer cases are not exercised. Success must return a boolean value.",
+      "This is test configuration, not /tmp/InterfaceMap.json. The current adapter expects numeric string values for that file's VapEnable."
+    ],
+    "remote": {
+      "response_field": "enabled",
+      "cases": {
+        "1": null,
+        "3": null,
+        "7": null,
+        "4": null
+      }
+    }
+    }
+  },
+  "wifi_hal_createVAP": {
+    "L2 test api inputs": {
+      "radio_index": 0,
+      "input_case_id": 1,
+      "max_num_vaps": 8,
+      "private_vap_name": "private_ssid_2g",
+      "private_vap_index": 0,
+      "private_bridge": "brlan0",
+      "guest_bridge": "brlan1",
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "num_vaps": 1, "ssids": ["HomeWiFi"]},
+        {"Case_ID": 2, "scenario": "multiple", "num_vaps": 4, "ssids": ["HomeWiFi", "GuestWiFi", "IoTWiFi", "MeshWiFi"]},
+        {"Case_ID": 3, "scenario": "maximum", "num_vaps": 8, "ssid_prefix": "MaxVAP"},
+        {"Case_ID": 4, "scenario": "bridges", "num_vaps": 2, "ssids": ["HomeWiFi", "GuestWiFi"]}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_createVAP",
+    "index_mode_definitions": [
+      {
+        "Case_ID": 1,
+        "id": "vap-0-ap-radio-0",
+        "radio_index": 0,
+        "vap_index": 0,
+        "vap_name": "private_ssid_2g",
+        "vap_mode": "wifi_vap_mode_ap",
+        "bridge_name": "brlan0",
+        "coverage_scope": "local-structural-only"
+      },
+      {
+        "Case_ID": 2,
+        "id": "vap-23-sta-radio-2",
+        "radio_index": 2,
+        "vap_index": 23,
+        "vap_name": "mesh_sta_6g",
+        "vap_mode": "wifi_vap_mode_sta",
+        "bridge_name": "",
+        "coverage_scope": "local-structural-only"
+      }
+    ],
+    "notes": [
+      "L1 parameterizes only the explicit valid and invalid cases below; no Cartesian matrix or static field ranges are expanded.",
+      "RAFT execution sends each case's full AP JSON. Local execution checks only radio_index, bssMaxSta, mgmtPowerControl and rekey_interval using the mock AP fixture.",
+      "These tests change AP settings and do not restore them. Never target the management connection.",
+      "Operational requests require a consistent populated getRadioVapInfoMap baseline; malformed provider output remains a failure.",
+      "Legacy remote_vap_maps are retained as reference only; L1 remote createVAP no longer sends zero-filled mapping-only structures."
+    ],
+    "valid": {
+      "expected_status": 0,
+      "expected_returncode": 0,
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 32,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 1,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 255,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          }
+        },
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 32,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 0
+          }
+        }
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "expected_returncode": 1,
+      "cases": [
+        {
+          "Case_ID": 1,
+          "expected": {
+            "expected_raft_returncode": 2
+          },
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 0,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 256,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 32,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3601
+          }
+        }
+      ]
+    },
+    "remote_vap_maps": {
+      "0": {
+        "vap1": "14:sta:mesh_sta_2g:-",
+        "vap2": "0:ap:private_ssid_2g:brlan0",
+        "vap3": "12:ap:mesh_backhaul_2g:brlan112"
+      },
+      "1": {
+        "vap1": "15:sta:mesh_sta_5g:-",
+        "vap2": "1:ap:private_ssid_5g:brlan0",
+        "vap3": "13:ap:mesh_backhaul_5g:brlan113"
+      },
+      "2": {
+        "vap1": "23:sta:mesh_sta_6g:-",
+        "vap2": "16:ap:private_ssid_6g:brlan0",
+        "vap3": "22:ap:mesh_backhaul_6g:brlan114"
+      }
+    }
+    }
+  },
+  "wifi_hal_post_init": {
+    "L1 test api inputs": {
+    "api": "wifi_hal_post_init",
+    "notes": [
+      "L1 post-init cases are parameterized only from this section's valid and invalid cases; no createVAP matrix is expanded.",
+      "The checked-in adapter starts a monitor thread on each post-init call. Use an approved isolated DUT and a lifecycle-safe provider or fresh server state between individually selected cases.",
+      "Numbered remote_vap_maps keys match valid Case_ID values; vap1, vap2, ... are ordered map entries, not HAL VAP indices.",
+      "CLI --vap-map=validN --profile=PATH reads valid Case_ID N and numbered map N; invalidN reads invalid Case_ID N and map invalidN. radio_index comes from the selected case.",
+      "Each entry is index:ap|sta:name:bridge; '-' means no bridge. CLI invalid1 uses negative radio_index; invalid2 has an invalid mode; invalid3 duplicates a VAP index. These are dispatcher-rejection fixtures, not HAL-negative tests.",
+      "Existing pytest negative cases retain their original unsupported-option checks; the new invalid map fixtures are selected by the CLI only.",
+      "Cases 1-3 use mapping-only input: runtime SSID/security fields remain zero. Use only an approved isolated DUT; success is an expectation, not verified hardware behavior.",
+      "valid4 sends full AP JSON to wifi_hal_post_init, including mgmtPowerControl and security.rekey_interval. Unexposed fields are preserved from provider readback; the AP identity must match. The checked-in adapter ignores the map, so success does not prove settings were applied. Local mapping-only mocks skip this DUT-only case."
+    ],
+    "remote_vap_maps": {
+      "1": {
+        "vap1": "14:sta:mesh_sta_2g:-",
+        "vap2": "0:ap:private_ssid_2g:brlan0",
+        "vap3": "12:ap:mesh_backhaul_2g:brlan112"
+      },
+      "2": {
+        "vap1": "15:sta:mesh_sta_5g:-",
+        "vap2": "1:ap:private_ssid_5g:brlan0",
+        "vap3": "13:ap:mesh_backhaul_5g:brlan113"
+      },
+      "3": {
+        "vap1": "23:sta:mesh_sta_6g:-",
+        "vap2": "16:ap:private_ssid_6g:brlan0",
+        "vap3": "22:ap:mesh_backhaul_6g:brlan114"
+      },
+      "4": {
+        "vap1": "0:ap:private_ssid1_2g:brlan0"
+      },
+      "invalid1": {
+        "vap1": "0:ap:private_ssid_2g:brlan0"
+      },
+      "invalid2": {
+        "vap1": "0:invalid:private_ssid_2g:brlan0"
+      },
+      "invalid3": {
+        "vap1": "0:ap:private_ssid_2g:brlan0",
+        "vap2": "0:ap:mesh_backhaul_2g:brlan112"
+      }
+    },
+    "columns": ["vap_name", "radio_index", "bssMaxSta", "mgmtPowerControl", "rekey_interval"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"vap_name": "private_ssid_2g", "radio_index": 0, "bssMaxSta": 64, "mgmtPowerControl": 0, "rekey_interval": 3600}},
+        {"Case_ID": 2, "parameters": {"vap_name": "private_ssid_5g", "radio_index": 1, "bssMaxSta": 64, "mgmtPowerControl": 0, "rekey_interval": 3600}},
+        {"Case_ID": 3, "parameters": {"vap_name": "private_ssid_6g", "radio_index": 2, "bssMaxSta": 64, "mgmtPowerControl": 0, "rekey_interval": 3600}},
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "vap_name": "private_ssid_2g",
+            "radio_index": 0,
+            "vap-map": "0:ap:private_ssid_2g:brlan0",
+            "ssid": "RDKB_CREATE_VAP_TEST",
+            "enabled": 1,
+            "showSsid": 1,
+            "isolation": 0,
+            "bssMaxSta": 32,
+            "wmm_enabled": 1,
+            "UAPSDEnabled": 1,
+            "mac_filter_enable": 0,
+            "mac_filter_mode": 0,
+            "mgmtPowerControl": 0,
+            "security_mode": 16,
+            "encr": 2,
+            "mfp": 0,
+            "key_type": 1,
+            "passphrase": "SyntheticTest123!",
+            "rekey_interval": 3600
+          },
+          "expected": {"expected_status": 0}
+        }
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"vap_name": "private_ssid_2g", "radio_index": -1, "bssMaxSta": 64, "mgmtPowerControl": 0, "rekey_interval": 3600}},
+        {"Case_ID": 2, "parameters": {"vap_name": "unsupported_ssid_2g", "radio_index": 0, "bssMaxSta": 64, "mgmtPowerControl": 0, "rekey_interval": 3600}},
+        {"Case_ID": 3, "parameters": {"vap_name": "private_ssid_2g", "radio_index": 0, "bssMaxSta": 0, "mgmtPowerControl": 0, "rekey_interval": 3600}}
+      ]
+    }
+    }
+  },
+  "wifi_getApAclDeviceNum": {
+    "L2 test api inputs": {
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_index": 0, "expected_count": 10},
+        {"Case_ID": 2, "scenario": "capacity", "radio_index": 0, "expected_count": 50},
+        {"Case_ID": 3, "scenario": "add", "radio_index": 0, "macs": ["AA:BB:CC:DD:EE:31", "AA:BB:CC:DD:EE:32", "AA:BB:CC:DD:EE:33", "AA:BB:CC:DD:EE:34", "AA:BB:CC:DD:EE:35"]},
+        {"Case_ID": 4, "scenario": "delete", "radio_index": 0, "macs": ["AA:BB:CC:DD:EE:04", "AA:BB:CC:DD:EE:05"]}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "output_pointer"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "output_pointer": null
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "output_pointer": null
+          }
+        }
+      ],
+      "expected_status": 0,
+      "expected_count": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": -1,
+            "output_pointer": null
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 24,
+            "output_pointer": null
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": 1,
+            "output_pointer": "NULL"
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        }
+      ],
+      "expected_status": -4,
+      "expected_count": -4
+    }
+    }
+  },
+  "wifi_hal_delApAclDevices": {
+    "L2 test api inputs": {
+      "restart_command": null,
+      "persistence_supported": null,
+      "restart_timeout": 120,
+      "poll_interval": 1,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indices": [0], "ssid": "HomeWiFi", "bridge": "brlan0", "entry_count": 10},
+        {"Case_ID": 2, "scenario": "dual-band", "radio_indices": [0, 1]},
+        {"Case_ID": 3, "scenario": "persistence", "radio_indices": [0]}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 1
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": -1
+          }
+        },
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "ap_index": 24
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_delApAclDevice": {
+    "L2 test api inputs": {
+      "association_samples": 3,
+      "association_interval": 0.5,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indices": [0], "macs": ["AA:BB:CC:DD:EE:01"]},
+        {"Case_ID": 2, "scenario": "multiple", "radio_indices": [0], "macs": ["AA:BB:CC:DD:EE:04", "AA:BB:CC:DD:EE:05", "AA:BB:CC:DD:EE:06"]},
+        {"Case_ID": 3, "scenario": "connected", "radio_indices": [0], "macs": ["AA:BB:CC:DD:EE:08"], "client_id": "sta1"},
+        {"Case_ID": 4, "scenario": "dual-band", "radio_indices": [0, 1], "macs": ["AA:BB:CC:DD:EE:01"]},
+        {"Case_ID": 5, "scenario": "reassociate", "radio_indices": [0], "macs": ["AA:BB:CC:DD:EE:0E"], "client_id": "sta1"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "mac"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 24,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 1,
+            "mac": null
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_addApAclDevice": {
+    "L2 test api inputs": {
+      "association_samples": 3,
+      "association_interval": 0.5,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_indices": [0], "mac": "AA:BB:CC:DD:EE:01"},
+        {"Case_ID": 2, "scenario": "dual-band", "radio_indices": [0, 1], "mac": "AA:BB:CC:DD:EE:01"},
+        {"Case_ID": 3, "scenario": "association", "radio_indices": [0], "mac": "AA:BB:CC:DD:EE:0E", "client_id": "sta1"},
+        {"Case_ID": 4, "scenario": "readback", "radio_indices": [0], "mac": "AA:BB:CC:DD:EE:10"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "mac"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 24,
+            "mac": "66:c4:82:aa:84:d5"
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 1,
+            "mac": null
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_init": {
+    "L1 test api inputs": {
+    "columns": [],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {}
+        }
+      ],
+      "expected_status": 0
+    }
+    }
+  },
+  "wifi_hal_pre_init": {
+    "L1 test api inputs": {
+    "columns": [],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {}
+        }
+      ],
+      "expected_status": 0
+    }
+    }
+  },
+  "wifi_hal_kickAssociatedDevice": {
+    "L2 test api inputs": {
+      "disconnect_timeout": 15,
+      "observation_samples": 3,
+      "observation_interval": 0.5,
+      "traffic": {
+        "baseline_packets": 3,
+        "active_packets": 12,
+        "post_packets": 3,
+        "warmup_seconds": 1,
+        "command_timeout": 30
+      },
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "ap_index": 0, "radio_index": 0, "mac": "AA:BB:CC:DD:EE:01", "ssid": "HomeWiFi"},
+        {"Case_ID": 2, "scenario": "multi-client", "ap_index": 0, "radio_index": 0, "mac": "AA:BB:CC:DD:EE:04", "associated_count": 5},
+        {"Case_ID": 3, "scenario": "association-table", "ap_index": 0, "radio_index": 0, "mac": "AA:BB:CC:DD:EE:06"},
+        {"Case_ID": 4, "scenario": "2g", "ap_index": 0, "radio_index": 0, "mac": "AA:BB:CC:DD:EE:0A", "band": 1, "channel": 6},
+        {"Case_ID": 5, "scenario": "5g", "ap_index": 1, "radio_index": 1, "mac": "AA:BB:CC:DD:EE:0B", "band": 2, "channel": 36},
+        {"Case_ID": 6, "scenario": "traffic", "ap_index": 0, "radio_index": 0, "mac": "AA:BB:CC:DD:EE:0C"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "mac"
+    ],
+    "valid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": 0, "mac": "66:c4:82:aa:84:d5"}},
+        {"Case_ID": 2, "parameters": {"ap_index": 23, "mac": "66:c4:82:aa:84:d5"}}
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"ap_index": 24, "mac": "00:AA:BB:CC:DD:EE"}},
+        {"Case_ID": 2, "parameters": {"ap_index": 23, "mac": "00:00:00:00:00:00"}}
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_get_default_radius_key": {
+    "L1 test api inputs": {
+    "columns": [
+      "vap_index",
+      "output_pointer",
+      "radius_key_buffer"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "vap_index": 0,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "vap_index": 1,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "vap_index": 2,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "vap_index": 3,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 5,
+          "parameters": {
+            "vap_index": 4,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 6,
+          "parameters": {
+            "vap_index": 5,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 7,
+          "parameters": {
+            "vap_index": 6,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 8,
+          "parameters": {
+            "vap_index": 7,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 9,
+          "parameters": {
+            "vap_index": 8,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 10,
+          "parameters": {
+            "vap_index": 0,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "TEST_KEY"
+          }
+        },
+        {
+          "Case_ID": 11,
+          "parameters": {
+            "vap_index": 0,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 12,
+          "parameters": {
+            "vap_index": 0,
+            "output_pointer": "NULL",
+            "radius_key_buffer": "radiusSecret123"
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        },
+        {
+          "Case_ID": 13,
+          "parameters": {
+            "vap_index": -1,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        },
+        {
+          "Case_ID": 14,
+          "parameters": {
+            "vap_index": 9,
+            "output_pointer": "VALID",
+            "radius_key_buffer": "radiusSecret123"
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_set_neighbor_report": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "request_command": null,
+      "monitor_interfaces": {"0": null, "1": null},
+      "expected_neighbors": {"0": null, "1": null},
+      "capture_duration": 10,
+      "capture_warmup": 1,
+      "steering_observation_seconds": 15,
+      "steering_sample_interval": 1,
+      "require_steering_transition": false,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:01"}]},
+        {"Case_ID": 2, "scenario": "response", "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:08"}]},
+        {"Case_ID": 3, "scenario": "steering", "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:09"}]},
+        {"Case_ID": 4, "scenario": "multi-radio", "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:0D"}, {"radio_index": 1, "mac": "AA:BB:CC:DD:EE:0E"}]}
+      ]
+    },
+    "L1 test api inputs": {
+    "_comment": {
+      "add": "1 is add; 0 is remove.",
+      "result": "Void setter: status 0 means dispatcher acceptance, not confirmation of a hardware neighbor-table update."
+    },
+    "columns": [
+      "ap_index",
+      "add",
+      "mac",
+      "setup_add"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "add": 1,
+            "mac": "66:c4:82:aa:84:d5",
+            "setup_add": null
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": 23,
+            "add": 1,
+            "mac": "66:c4:82:aa:84:d5",
+            "setup_add": null
+          }
+        },
+        {
+          "Case_ID": 6,
+          "parameters": {
+            "ap_index": 1,
+            "add": 0,
+            "mac": "66:c4:82:aa:84:d5",
+            "setup_add": null
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": -1,
+            "add": 1,
+            "mac": "66:c4:82:aa:84:d5",
+            "setup_add": null
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_setGASConfiguration": {
+    "L2 test api inputs": {
+      "configuration": {"advertisement_id": 1, "pause": 0, "response_timeout": 5000, "comeback_delay": 100, "buffering_time": 5, "response_limit": 2048},
+      "readback_command": null,
+      "request_command": null,
+      "monitor_interfaces": {"0": null},
+      "station_mac": null,
+      "capture_duration": 15,
+      "capture_warmup": 1,
+      "expected_elements": null,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "passpoint"},
+        {"Case_ID": 3, "scenario": "advertisement"},
+        {"Case_ID": 4, "scenario": "multi-element"},
+        {"Case_ID": 5, "scenario": "request-response"},
+        {"Case_ID": 6, "scenario": "capture"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "advertisementID",
+      "input_struct",
+      "gas_config"
+    ],
+    "valid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 2, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": false, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 3, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 4, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 1, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 5, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 3600, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 6, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 0, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 7, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 3600, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 8, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 0, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 9, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 3600, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 10, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 1}}},
+        {"Case_ID": 11, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 65535}}}
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {"Case_ID": 1, "parameters": {"advertisementID": -1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 2, "parameters": {"advertisementID": 256, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 3, "parameters": {"advertisementID": 1, "input_struct": "NULL", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}, "expected": {"expected_status": -4}},
+        {"Case_ID": 4, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 0, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 5, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 3601, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 6, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 3601, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 7, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 3601, "QueryResponseLengthLimit": 2048}}},
+        {"Case_ID": 8, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 0}}},
+        {"Case_ID": 9, "parameters": {"advertisementID": 1, "input_struct": "VALID", "gas_config": {"AdvertisementID": 1, "PauseForServerResponse": true, "ResponseTimeout": 5, "ComeBackDelay": 1, "ResponseBufferingTime": 5, "QueryResponseLengthLimit": 65536}}}
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_getApManagementFramePowerControl": {
+    "L2 test api inputs": {
+      "input_case_id": 1,
+      "setter_case_id": 1,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional"},
+        {"Case_ID": 2, "scenario": "consistency"},
+        {"Case_ID": 3, "scenario": "dual-band"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "output_pointer"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "output_pointer": null
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "output_pointer": null
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": -1,
+            "output_pointer": null
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 1,
+            "output_pointer": "NULL"
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        }
+      ],
+      "expected_status": -4
+    }
+    }
+  },
+  "wifi_setApManagementFramePowerControl": {
+    "L2 test api inputs": {
+      "observation_samples": 3,
+      "observation_interval": 0.5,
+      "traffic": {
+        "baseline_packets": 3,
+        "active_packets": 12,
+        "post_packets": 3,
+        "warmup_seconds": 1,
+        "command_timeout": 30
+      },
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_index": 0, "ap_index": 0, "dbm": 18},
+        {"Case_ID": 2, "scenario": "channel", "radio_index": 0, "ap_index": 0, "dbm": 17, "channel": 6},
+        {"Case_ID": 3, "scenario": "channel", "radio_index": 1, "ap_index": 1, "dbm": 21, "channel": 36},
+        {"Case_ID": 4, "scenario": "beacon", "radio_index": 0, "ap_index": 0, "dbm": 20, "ssid": "HomeWiFi"},
+        {"Case_ID": 5, "scenario": "traffic", "radio_index": 0, "ap_index": 0, "dbm": 18}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "dbm"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "dbm": -30
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "dbm": 30
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 24,
+            "dbm": -10
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 23,
+            "dbm": 100
+          }
+        }
+      ],
+      "expected_status": -4
+    }
+    }
+  },
+  "wifi_hal_setApMacAddressControlMode": {
+    "L2 test api inputs": {
+      "hal_mode_readback_command": null,
+      "association_samples": 3,
+      "association_interval": 0.5,
+      "capture_duration": 30,
+      "capture_warmup": 2,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radio_index": 0, "ap_index": 0, "filter_mode": 1, "ssid": "HomeWiFi", "bridge": "brlan0"},
+        {"Case_ID": 2, "scenario": "association", "radio_index": 0, "ap_index": 0, "filter_mode": 1, "client_id": "sta1", "mac": "AA:BB:CC:DD:EE:08"},
+        {"Case_ID": 3, "scenario": "2g", "radio_index": 0, "ap_index": 0, "filter_mode": 1, "client_id": "sta1", "mac": "AA:BB:CC:DD:EE:08"},
+        {"Case_ID": 4, "scenario": "5g", "radio_index": 1, "ap_index": 1, "filter_mode": 1, "client_id": "sta1", "mac": "AA:BB:CC:DD:EE:08"},
+        {"Case_ID": 5, "scenario": "capture", "radio_index": 0, "ap_index": 0, "filter_mode": 1, "client_id": "sta1", "mac": "AA:BB:CC:DD:EE:08"}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "filter_mode"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "filter_mode": 0
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 2,
+            "filter_mode": 1
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": 23,
+            "filter_mode": 2
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "ap_index": -1,
+            "filter_mode": 0
+          }
+        },
+        {
+          "Case_ID": 5,
+          "parameters": {
+            "ap_index": 25,
+            "filter_mode": 1
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_sendDataFrame": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "client_state_command": null,
+      "client_capture_command": null,
+      "monitor_capture_command": null,
+      "monitor_interface": null,
+      "five_ghz_client_mac": null,
+      "clients": {
+        "aa:bb:cc:dd:ee:01": {"interface": null},
+        "aa:bb:cc:dd:ee:04": {"interface": null},
+        "aa:bb:cc:dd:ee:0d": {"interface": null}
+      },
+      "connection_timeout": 10,
+      "poll_interval": 1,
+      "capture_duration": 8,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "payload": "Test Payload", "data_len": 12,
+         "targets": [{"radio_index": 0, "mac": "aa:bb:cc:dd:ee:01"}], "monitor": false},
+        {"Case_ID": 2, "payload": "2G Traffic", "data_len": 10,
+         "targets": [{"radio_index": 0, "mac": "aa:bb:cc:dd:ee:04"},
+                     {"radio_index": 1, "mac": null}], "monitor": false},
+        {"Case_ID": 3, "payload": "Packet Capture Test", "data_len": 19,
+         "targets": [{"radio_index": 0, "mac": "aa:bb:cc:dd:ee:0d"}], "monitor": true}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["ap_index", "mac", "data", "insert_llc", "eth_proto", "prio"],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 0,
+            "mac": "66:55:44:33:22:11",
+            "data": "abcdef0123456789",
+            "insert_llc": 1,
+            "eth_proto": 5678,
+            "prio": 7
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 1,
+            "mac": "aa:bb:cc:dd:ee:ff",
+            "data": "0102030405",
+            "insert_llc": 1,
+            "eth_proto": 2048,
+            "prio": 7
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": -1,
+            "mac": "aa:bb:cc:dd:ee:ff",
+            "data": "0102030405",
+            "insert_llc": 1,
+            "eth_proto": 2048,
+            "prio": 7
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_startNeighborScan": {
+    "L1 test api inputs": {
+    "columns": [
+      "ap_index",
+      "scan_mode",
+      "dwell_time",
+      "chan_num",
+      "chan_list"
+    ],
+    "valid": {
+      "cases": [
+        {
+          "Case_ID": 1,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 2,
+          "parameters": {
+            "ap_index": 2,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 3,
+          "parameters": {
+            "ap_index": 3,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 4,
+          "parameters": {
+            "ap_index": 4,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 5,
+          "parameters": {
+            "ap_index": 5,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 6,
+          "parameters": {
+            "ap_index": 6,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 7,
+          "parameters": {
+            "ap_index": 7,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 8,
+          "parameters": {
+            "ap_index": 8,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 9,
+          "parameters": {
+            "ap_index": 9,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 10,
+          "parameters": {
+            "ap_index": 10,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 11,
+          "parameters": {
+            "ap_index": 11,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 12,
+          "parameters": {
+            "ap_index": 12,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 13,
+          "parameters": {
+            "ap_index": 13,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 14,
+          "parameters": {
+            "ap_index": 14,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 15,
+          "parameters": {
+            "ap_index": 15,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 16,
+          "parameters": {
+            "ap_index": 16,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 17,
+          "parameters": {
+            "ap_index": 17,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 18,
+          "parameters": {
+            "ap_index": 18,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 19,
+          "parameters": {
+            "ap_index": 19,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 20,
+          "parameters": {
+            "ap_index": 20,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 21,
+          "parameters": {
+            "ap_index": 21,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 22,
+          "parameters": {
+            "ap_index": 22,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 23,
+          "parameters": {
+            "ap_index": 23,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 24,
+          "parameters": {
+            "ap_index": 0,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 25,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 0,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 26,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 2,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 27,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 3,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 28,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 4,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 29,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 5,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 30,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 10,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 31,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 11,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 32,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 999,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 33,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 1000,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 34,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 5,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": [
+              1
+            ]
+          }
+        },
+        {
+          "Case_ID": 35,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 5,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": [
+              233
+            ]
+          }
+        },
+        {
+          "Case_ID": 36,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 5,
+            "dwell_time": 100,
+            "chan_num": 233,
+            "chan_list": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155,
+              156,
+              157,
+              158,
+              159,
+              160,
+              161,
+              162,
+              163,
+              164,
+              165,
+              166,
+              167,
+              168,
+              169,
+              170,
+              171,
+              172,
+              173,
+              174,
+              175,
+              176,
+              177,
+              178,
+              179,
+              180,
+              181,
+              182,
+              183,
+              184,
+              185,
+              186,
+              187,
+              188,
+              189,
+              190,
+              191,
+              192,
+              193,
+              194,
+              195,
+              196,
+              197,
+              198,
+              199,
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208,
+              209,
+              210,
+              211,
+              212,
+              213,
+              214,
+              215,
+              216,
+              217,
+              218,
+              219,
+              220,
+              221,
+              222,
+              223,
+              224,
+              225,
+              226,
+              227,
+              228,
+              229,
+              230,
+              231,
+              232,
+              233
+            ]
+          }
+        }
+      ],
+      "expected_status": 0
+    },
+    "invalid": {
+      "cases": [
+        {
+          "Case_ID": 37,
+          "parameters": {
+            "ap_index": -1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 38,
+          "parameters": {
+            "ap_index": 24,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 39,
+          "parameters": {
+            "ap_index": 25,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 40,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": -1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 41,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 6,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 42,
+          "parameters": {
+            "ap_index": 0,
+            "scan_mode": 6,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 43,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": -1,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 44,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 0,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 45,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 9,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 46,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 1001,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 47,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 0,
+            "chan_list": []
+          }
+        },
+        {
+          "Case_ID": 48,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 234,
+            "chan_list": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155,
+              156,
+              157,
+              158,
+              159,
+              160,
+              161,
+              162,
+              163,
+              164,
+              165,
+              166,
+              167,
+              168,
+              169,
+              170,
+              171,
+              172,
+              173,
+              174,
+              175,
+              176,
+              177,
+              178,
+              179,
+              180,
+              181,
+              182,
+              183,
+              184,
+              185,
+              186,
+              187,
+              188,
+              189,
+              190,
+              191,
+              192,
+              193,
+              194,
+              195,
+              196,
+              197,
+              198,
+              199,
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208,
+              209,
+              210,
+              211,
+              212,
+              213,
+              214,
+              215,
+              216,
+              217,
+              218,
+              219,
+              220,
+              221,
+              222,
+              223,
+              224,
+              225,
+              226,
+              227,
+              228,
+              229,
+              230,
+              231,
+              232,
+              233,
+              234
+            ]
+          }
+        },
+        {
+          "Case_ID": 49,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": null
+          },
+          "expected": {
+            "expected_status": -4
+          }
+        },
+        {
+          "Case_ID": 50,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": []
+          }
+        },
+        {
+          "Case_ID": 51,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 2,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 52,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 4,
+            "chan_list": [
+              1,
+              6,
+              11
+            ]
+          }
+        },
+        {
+          "Case_ID": 53,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": [
+              0
+            ]
+          }
+        },
+        {
+          "Case_ID": 54,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": [
+              -1
+            ]
+          }
+        },
+        {
+          "Case_ID": 55,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 1,
+            "chan_list": [
+              234
+            ]
+          }
+        },
+        {
+          "Case_ID": 56,
+          "parameters": {
+            "ap_index": 1,
+            "scan_mode": 1,
+            "dwell_time": 100,
+            "chan_num": 3,
+            "chan_list": [
+              1,
+              6,
+              234
+            ]
+          }
+        }
+      ],
+      "expected_status": -1
+    }
+    }
+  },
+  "wifi_hal_setRadioOperatingParameters": {
+    "L2 test api inputs": {
+      "radio_index": 1,
+      "functional_parameters": {
+        "enable": 1,
+        "band": 2,
+        "channel": 36,
+        "channel_width": 4,
+        "auto_channel": 0,
+        "transmit_power": 20,
+        "beacon_interval": 100,
+        "dtim_period": 1,
+        "country_code": 229,
+        "operating_class": 128
+      },
+      "transmit_power_unit": "percent",
+      "cases": [
+        {
+          "Case_ID": 1,
+          "scenario": "channel36_20mhz",
+          "frequency_mhz": 5180,
+          "overrides": {"enable": 1, "band": 2, "channel": 36, "channel_width": 1, "auto_channel": 0, "operating_class": 115},
+          "change_fields": ["channel"]
+        },
+        {
+          "Case_ID": 2,
+          "scenario": "channel",
+          "overrides": {"enable": 1, "band": 2, "channel": 44, "channel_width": 4, "auto_channel": 0, "operating_class": 128},
+          "change_fields": ["channel"],
+          "capture": true
+        },
+        {
+          "Case_ID": 3,
+          "scenario": "width",
+          "overrides": {"enable": 1, "band": 2, "channel": 36, "channel_width": 8, "auto_channel": 0, "operating_class": 129},
+          "change_fields": ["channel_width"],
+          "capture": true
+        },
+        {
+          "Case_ID": 4,
+          "scenario": "acs",
+          "overrides": {"enable": 1, "auto_channel": 1, "channel": 0},
+          "change_fields": ["auto_channel"]
+        },
+        {
+          "Case_ID": 5,
+          "scenario": "power",
+          "overrides": {"enable": 1, "band": 2, "channel": 36, "auto_channel": 0, "transmit_power": 20},
+          "change_fields": ["transmit_power"]
+        }
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_setRadioOperatingParameters",
+    "remote_hardware": {
+      "description": "Five radio 0 DUT scenarios: four positive cases (manual channel 6, manual channel 11, DTIM period 2, and beacon interval 200) expect status 0; exactly one invalid case uses channel 11, operating class 0 and transmit power 100 and expects the user-observed status -1 (invalid argument value). The failing input does not establish which field causes rejection. All cases disable auto-channel; positive cases use operating class 81. The baseline is a case-value template based on earlier getter readback, not a required initial DUT state. Before each setter the controller saves the live settings, sends the configured case unchanged, and verifies successful readback. It restores the live snapshot after mutation, except when an expected rejection leaves exposed settings unchanged. Restoration can fail if the provider rejects its own snapshot; such failures are reported, not ignored. Use only on an approved isolated DUT; MOCK selectors are never sent remotely.",
+      "baselines": [
+        {
+          "radio_index": 0,
+          "enable": 1,
+          "band": 1,
+          "auto_channel": 0,
+          "channel": 11,
+          "channel_width": 1,
+          "variant": 140,
+          "country_code": 104,
+          "operating_class": 0,
+          "dtim_period": 1,
+          "beacon_interval": 100,
+          "transmit_power": 100
+        }
+      ],
+      "cases": [
+        {
+          "Case_ID": 1,
+          "radio_index": 0,
+          "overrides": {
+            "auto_channel": 0,
+            "channel": 6,
+            "operating_class": 81
+          },
+          "expected_status": 0
+        },
+        {
+          "Case_ID": 2,
+          "radio_index": 0,
+          "overrides": {
+            "auto_channel": 0,
+            "channel": 11,
+            "operating_class": 81
+          },
+          "expected_status": 0
+        },
+        {
+          "Case_ID": 3,
+          "radio_index": 0,
+          "overrides": {
+            "auto_channel": 0,
+            "channel": 6,
+            "operating_class": 81,
+            "dtim_period": 2
+          },
+          "expected_status": 0
+        },
+        {
+          "Case_ID": 4,
+          "radio_index": 0,
+          "overrides": {
+            "auto_channel": 0,
+            "channel": 6,
+            "operating_class": 81,
+            "beacon_interval": 200
+          },
+          "expected_status": 0
+        },
+        {
+          "Case_ID": 5,
+          "radio_index": 0,
+          "overrides": {
+            "auto_channel": 0,
+            "channel": 11,
+            "operating_class": 0,
+            "transmit_power": 100
+          },
+          "expected_status": -1
+        }
+      ]
+    },
+    "description": "Single JSON-driven test59 for one API. Valid group: one field at a time at its local MOCK min/max endpoint (values in dispatcher/include/mock_radio_operation.h), all other fields at baseline. Invalid group: full baseline/min/max profiles at out-of-range radio indices (-1 and 3 == MAX_NUM_RADIOS). Local policy, not vendor limits. Baseline group: fixed full nested fixture (no field/profile options) at radio 1. Invalid NULL group: NULL operationParam pointer (via --output-pointer=NULL) at a valid radio index must return the HAL error.",
+    "valid_baseline": {
+      "case_type": "valid",
+      "first_case_id": 1,
+      "radio_indices": [
+        1
+      ],
+      "expected": {
+        "expected_status": 0
+      }
+    },
+    "valid_field_boundaries": {
+      "case_type": "valid",
+      "first_case_id": 2,
+      "radio_indices": [
+        0,
+        1,
+        2
+      ],
+      "boundaries": [
+        "min",
+        "max"
+      ],
+      "expected": {
+        "expected_status": 0
+      },
+      "fields": [
+        "enable",
+        "autoChannelEnabled",
+        "band",
+        "channel",
+        "numSecondaryChannels",
+        "channelWidth",
+        "variant",
+        "countryCode",
+        "operatingEnvironment",
+        "guardInterval",
+        "mcs",
+        "csa_beacon_count",
+        "regDomain",
+        "dtimPeriod",
+        "beaconInterval",
+        "operatingClass",
+        "basicDataTransmitRates",
+        "operationalDataTransmitRates",
+        "fragmentationThreshold",
+        "transmitPower",
+        "rtsThreshold",
+        "radioStatsMeasuringRate",
+        "radioStatsMeasuringInterval",
+        "userControl",
+        "adminControl",
+        "chanUtilThreshold",
+        "autoChanRefreshPeriod",
+        "DFSTimer",
+        "numOperatingClasses",
+        "DCSEnabled",
+        "factoryResetSsid",
+        "ctsProtection",
+        "obssCoex",
+        "stbcEnable",
+        "greenFieldEnable",
+        "chanUtilSelfHealEnable",
+        "DfsEnabled",
+        "DfsEnabledBootup",
+        "EcoPowerDown",
+        "amsduEnable",
+        "acs_keep_out_reset",
+        "radarDetected",
+        {
+          "template": "channelSecondary[{0}]",
+          "shape": [
+            3
+          ]
+        },
+        {
+          "template": "channel_map[{0}].{1}",
+          "shape": [
+            64
+          ],
+          "members": [
+            "ch_number",
+            "ch_state"
+          ]
+        },
+        {
+          "template": "amsduTid[{0}]",
+          "shape": [
+            8
+          ]
+        },
+        "puncturingInfo.punct_bitmap",
+        "puncturingInfo.punct_acs_threshold",
+        "channels_per_bandwidth[0].chanwidth",
+        "channels_per_bandwidth[0].num_channels_list",
+        {
+          "template": "channels_per_bandwidth[0].channels_list[{0}].num_channels",
+          "shape": [
+            8
+          ]
+        },
+        {
+          "template": "channels_per_bandwidth[0].channels_list[{0}].channels_list[{1}]",
+          "shape": [
+            8,
+            8
+          ]
+        },
+        "operatingClasses[0].operatingClass",
+        "operatingClasses[0].maxTxPower",
+        "operatingClasses[0].numChannels",
+        {
+          "template": "operatingClasses[0].channels[{0}]",
+          "shape": [
+            8
+          ]
+        }
+      ]
+    },
+    "invalid_profile_boundaries": {
+      "case_type": "invalid",
+      "first_case_id": 1,
+      "radio_indices": [
+        -1,
+        3
+      ],
+      "profiles": [
+        "baseline",
+        "min",
+        "max"
+      ],
+      "expected": {
+        "expected_status": -1
+      }
+    },
+    "invalid_null_structure": {
+      "case_type": "invalid",
+      "first_case_id": 7,
+      "radio_indices": [
+        1
+      ],
+      "output_pointer": "NULL",
+      "expected": {
+        "expected_status": -4
+      }
+    }
+    }
+  },
+  "wifi_hal_set_acs_keep_out_chans": {
+    "L2 test api inputs": {
+      "apply_command": null,
+      "readback_command": null,
+      "trigger_acs_command": null,
+      "restart_command": null,
+      "snapshot_command": null,
+      "restore_command": null,
+      "configuration_command": null,
+      "monitor_tune_command": null,
+      "monitor_interfaces": {"0": null, "1": null},
+      "five_ghz_keep_out": null,
+      "persistence_requirement": null,
+      "connection_timeout": 60,
+      "poll_interval": 1,
+      "capture_duration": 8,
+      "minimum_beacons": 3,
+      "cases": [
+        {"Case_ID": 1, "scenario": "functional", "radios": [0], "keep_out": [1, 6]},
+        {"Case_ID": 2, "scenario": "dual_band", "radios": [0, 1], "keep_out": [1, 6, 11]},
+        {"Case_ID": 3, "scenario": "persistence", "radios": [0], "keep_out": [1, 6, 11]}
+      ]
+    },
+    "L1 test api inputs": {
+    "columns": ["radio_index", "band", "channel", "channel_width", "output_pointer"],
+    "valid": {
+      "expected_status": 0,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"radio_index": 0, "band": 2, "channel": 1, "channel_width": 20, "output_pointer": null}},
+        {"Case_ID": 2, "parameters": {"radio_index": 1, "band": 5, "channel": 36, "channel_width": 20, "output_pointer": null}},
+        {"Case_ID": 3, "parameters": {"radio_index": 2, "band": 6, "channel": 37, "channel_width": 20, "output_pointer": null}}
+      ]
+    },
+    "invalid": {
+      "expected_status": -1,
+      "cases": [
+        {"Case_ID": 1, "parameters": {"radio_index": -1, "band": 2, "channel": 1, "channel_width": 20, "output_pointer": null}},
+        {"Case_ID": 2, "parameters": {"radio_index": 0, "band": 2, "channel": 1, "channel_width": 20, "output_pointer": "NULL"}, "expected": {"expected_status": -4}}
+      ]
+    }
+    }
+  },
+  "wifi_hal_setApWpsCancel": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "cleanup_command": null,
+      "monitor_interface": null,
+      "client": null,
+      "client_snapshot_command": null,
+      "client_prepare_command": null,
+      "client_pbc_command": null,
+      "client_status_command": null,
+      "client_iw_command": null,
+      "client_restore_command": null,
+      "connection_timeout": 10,
+      "poll_interval": 1,
+      "capture_duration": 12,
+      "capture_warmup": 1,
+      "settle_time": 1,
+      "rejection_window": 8,
+      "minimum_post_frames": 3,
+      "cases": [
+        {"Case_ID": 1, "ap_index": 0, "scenario": "cancel_and_reject"},
+        {"Case_ID": 2, "ap_index": 0, "scenario": "cancel_advertisement"}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_setApWpsCancel",
+    "signature": "INT wifi_hal_setApWpsCancel(INT ap_index)"
+    }
+  },
+  "wifi_hal_setApWpsButtonPush": {
+    "L2 test api inputs": {
+      "readback_command": null,
+      "cancel_command": null,
+      "monitor_interface": null,
+      "client": null,
+      "client_snapshot_command": null,
+      "client_prepare_command": null,
+      "client_pbc_command": null,
+      "client_status_command": null,
+      "client_iw_command": null,
+      "client_restore_command": null,
+      "iperf_command": null,
+      "server_address": null,
+      "connection_timeout": 30,
+      "poll_interval": 1,
+      "capture_duration": 75,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "ap_index": 0, "scenario": "activation"},
+        {"Case_ID": 2, "ap_index": 0, "scenario": "pairing"},
+        {"Case_ID": 3, "ap_index": 0, "scenario": "information_elements"}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_setApWpsButtonPush",
+    "signature": "INT wifi_hal_setApWpsButtonPush(INT apIndex)"
+    }
+  },
+  "wifi_hal_startScan": {
+    "L2 test api inputs": {
+      "provider_contract": null,
+      "scan_readback_command": null,
+      "expected_neighbors": [],
+      "monitor_interfaces": {},
+      "scan_timeout": 20,
+      "poll_interval": 1,
+      "capture_duration": 25,
+      "capture_warmup": 1,
+      "cases": [
+        {"Case_ID": 1, "radio_index": 0, "scan_mode": 2, "dwell_time": 100, "channels": [1, 6, 11]},
+        {"Case_ID": 2, "radio_index": 0, "scan_mode": 2, "dwell_time": 100, "channels": [1, 6, 11]},
+        {"Case_ID": 3, "radio_index": 0, "scan_mode": 1, "dwell_time": 100, "channels": []},
+        {"Case_ID": 4, "radio_index": 0, "scan_mode": 1, "dwell_time": 100, "channels": []}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_startScan",
+    "signature": "INT wifi_hal_startScan(wifi_radio_index_t index, wifi_neighborScanMode_t scan_mode, INT dwell_time, UINT num, INT *chan_list)"
+    }
+  },
+  "wifi_hal_disconnect": {
+    "L2 test api inputs": {
+      "inventory_command": null,
+      "snapshot_command": null,
+      "restore_command": null,
+      "configure_credentials_command": null,
+      "disconnect_command": null,
+      "connect_readback_command": null,
+      "processing_readback_command": null,
+      "traffic_start_command": null,
+      "traffic_readback_command": null,
+      "traffic_stop_command": null,
+      "disconnect_transmits": null,
+      "monitor_interfaces": {"0": null, "1": null},
+      "capture_duration": 10,
+      "capture_warmup": 1,
+      "connection_timeout": 20,
+      "poll_interval": 1,
+      "traffic_sample_interval": 1,
+      "minimum_payload_bytes": 1024,
+      "traffic_address": null,
+      "networks": {
+        "home": {"ssid": "HomeWiFi", "bssid": "AA:BB:CC:DD:EE:01", "channel": 36, "freq": 5180, "radio_index": 1, "security": "WPA2-Personal"},
+        "wpa2": null,
+        "wpa3": null
+      },
+      "cases": [
+        {"Case_ID": 1, "networks": ["home"]},
+        {"Case_ID": 2, "networks": ["wpa2", "wpa3"]}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_disconnect",
+    "signature": "INT wifi_hal_disconnect(INT ap_index)"
+    }
+  },
+  "wifi_hal_connect": {
+    "L2 test api inputs": {
+      "inventory_command": null,
+      "snapshot_command": null,
+      "restore_command": null,
+      "configure_credentials_command": null,
+      "disconnect_command": null,
+      "processing_readback_command": null,
+      "restart_test_ap_command": null,
+      "restore_test_ap_command": null,
+      "test_ap_state_command": null,
+      "monitor_interfaces": {"0": null, "1": null},
+      "capture_duration": 25,
+      "capture_warmup": 1,
+      "connection_timeout": 20,
+      "poll_interval": 1,
+      "traffic_address": null,
+      "networks": {
+        "home": {"ssid": "HomeWiFi", "bssid": "AA:BB:CC:DD:EE:01", "channel": 36, "freq": 5180, "radio_index": 1, "security": "WPA2-Personal"},
+        "wpa2": null,
+        "wpa3": null,
+        "band24": {"ssid": "Home24G", "bssid": "AA:BB:CC:DD:EE:02", "channel": 6, "freq": 2437, "radio_index": 0, "security": "WPA2-Personal"},
+        "band5": null,
+        "reconnect": null
+      },
+      "cases": [
+        {"Case_ID": 1, "networks": ["home"], "ap_index": 0},
+        {"Case_ID": 2, "networks": ["wpa2", "wpa3"]},
+        {"Case_ID": 3, "networks": ["band24", "band5"]},
+        {"Case_ID": 4, "networks": ["reconnect"]}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_connect",
+    "signature": "INT wifi_hal_connect(INT ap_index, wifi_bss_info_t *bss)",
+    "description": "Six JSON-driven setter cases for test_61: valid AP indices 0, 23, 1 and 8 with the local baseline bss fixture, invalid AP index -1, and NULL bss at AP index 1. AP index domain 0..23 and NULL rejection are LOCAL mock policy; the vendor adapter stub returns RETURN_OK unconditionally.",
+    "cases": [
+      {
+        "name": "Minimum supported AP index",
+        "case_type": "valid",
+        "case_id": 1,
+        "ap_index": 0,
+        "bss": "&bssInfo",
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Lower boundary validation; check status and capture evidence"
+      },
+      {
+        "name": "Maximum supported AP index",
+        "case_type": "valid",
+        "case_id": 2,
+        "ap_index": 23,
+        "bss": "&bssInfo",
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Upper boundary of the local AP index domain (MAX_AP_INDEX=23)"
+      },
+      {
+        "name": "Typical supported AP index",
+        "case_type": "valid",
+        "case_id": 3,
+        "ap_index": 1,
+        "bss": "&bssInfo",
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Valid non-boundary AP index with the local baseline BSS fixture"
+      },
+      {
+        "name": "MAX_NUM_VAPS-1 AP index",
+        "case_type": "valid",
+        "case_id": 4,
+        "ap_index": 8,
+        "bss": "&bssInfo",
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Boundary validation for AP index (MAX_NUM_VAPS=9 in the local mock)"
+      },
+      {
+        "name": "Invalid negative AP index",
+        "case_type": "invalid",
+        "case_id": 1,
+        "ap_index": -1,
+        "bss": "&bssInfo",
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Lower out-of-range validation"
+      },
+      {
+        "name": "NULL bss structure",
+        "case_type": "invalid",
+        "case_id": 2,
+        "ap_index": 1,
+        "bss": "NULL",
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "NULL wifi_bss_info_t pointer at a valid AP index"
+      }
+    ]
+    }
+  },
+  "wifi_hal_getScanResults": {
+    "L2 test api inputs": {
+      "provider_contract": null,
+      "scan_readback_command": null,
+      "five_ghz_channel": 36,
+      "expected_neighbors": [],
+      "monitor_interfaces": {},
+      "scan_timeout": 20,
+      "poll_interval": 0.5,
+      "capture_warmup": 2,
+      "capture_duration": 25,
+      "cases": [
+        {"Case_ID": 1, "name": "Functional Scan Result Retrieval"},
+        {"Case_ID": 2, "name": "2.4/5 GHz Scan Result Validation"},
+        {"Case_ID": 3, "name": "Channel Information Validation"},
+        {"Case_ID": 4, "name": "Scan Consistency Validation"},
+        {"Case_ID": 5, "name": "Beacon Frame Correlation Validation"}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_getScanResults",
+    "signature": "INT wifi_hal_getScanResults(wifi_radio_index_t index, wifi_channel_t *channel, wifi_bss_info_t **bss, UINT *num_bss)",
+    "description": "Dynamic getter cases. index/channel are inputs; bss/num_bss are outputs (bss is a malloc'ed array freed by the dispatcher). channel 'NULL' passes a NULL wifi_channel_t*; output_pointer 'NULL' passes NULL bss and num_bss; band null omits --band (dispatcher default per radio: 0x1/0x2/0x10). Radio index domain 0..MAX_NUM_RADIOS-1, channel ranges and band matching are LOCAL mock policy; the vendor adapter stub returns RETURN_OK unconditionally.",
+    "cases": [
+      {
+        "name": "radio 0 channel 6",
+        "case_type": "valid",
+        "case_id": 1,
+        "radio_index": 0,
+        "channel": 6,
+        "band": 1,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": 0,
+          "num_bss": 3
+        },
+        "note": "index=0, valid configured 2.4 GHz channel, valid bss/num_bss pointers -> results returned"
+      },
+      {
+        "name": "radio MAX_NUM_RADIOS-1 channel 37",
+        "case_type": "valid",
+        "case_id": 2,
+        "radio_index": 2,
+        "channel": 37,
+        "band": 16,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": 0,
+          "num_bss": 3
+        },
+        "note": "index=MAX_NUM_RADIOS-1 (2), 6 GHz channel 37 with band 0x10 -> results returned"
+      },
+      {
+        "name": "radio 1 channel 36 band 5L",
+        "case_type": "valid",
+        "case_id": 3,
+        "radio_index": 1,
+        "channel": 36,
+        "band": 4,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": 0,
+          "num_bss": 3
+        },
+        "note": "index=1, channel 36 with WIFI_FREQUENCY_5L_BAND (0x4) accepted on the 5 GHz radio"
+      },
+      {
+        "name": "radio 1 channel 149 default band",
+        "case_type": "valid",
+        "case_id": 4,
+        "radio_index": 1,
+        "channel": 149,
+        "band": null,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": 0,
+          "num_bss": 3
+        },
+        "note": "index=1, channel 149, band omitted -> dispatcher default WIFI_FREQUENCY_5_BAND"
+      },
+      {
+        "name": "radio MAX_NUM_RADIOS",
+        "case_type": "invalid",
+        "case_id": 1,
+        "radio_index": 3,
+        "channel": 6,
+        "band": 1,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "index=MAX_NUM_RADIOS (3) with valid channel/bss/num_bss -> out-of-range, WIFI_HAL_ERROR"
+      },
+      {
+        "name": "radio -1 channel NULL",
+        "case_type": "invalid",
+        "case_id": 2,
+        "radio_index": -1,
+        "channel": "NULL",
+        "band": null,
+        "output_pointer": "NULL",
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "index=-1, channel=NULL, bss/num_bss NULL -> status -4 (invalid arguments)"
+      },
+      {
+        "name": "radio 0 channel NULL",
+        "case_type": "invalid",
+        "case_id": 3,
+        "radio_index": 0,
+        "channel": "NULL",
+        "band": null,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "valid index but channel=NULL -> status -4 (invalid arguments)"
+      },
+      {
+        "name": "radio 0 output NULL",
+        "case_type": "invalid",
+        "case_id": 4,
+        "radio_index": 0,
+        "channel": 6,
+        "band": 1,
+        "output_pointer": "NULL",
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "valid index/channel but bss=NULL and num_bss=NULL -> status -4 (invalid arguments)"
+      },
+      {
+        "name": "radio 0 channel 15",
+        "case_type": "invalid",
+        "case_id": 5,
+        "radio_index": 0,
+        "channel": 15,
+        "band": 1,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "2.4 GHz channel 15 outside local range 1..14 -> WIFI_HAL_ERROR"
+      },
+      {
+        "name": "radio 0 band mismatch",
+        "case_type": "invalid",
+        "case_id": 6,
+        "radio_index": 0,
+        "channel": 6,
+        "band": 2,
+        "output_pointer": null,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "channel 6 tagged WIFI_FREQUENCY_5_BAND on the 2.4 GHz radio -> WIFI_HAL_ERROR"
+      },
+      {
+        "name": "radio 1 bss NULL",
+        "case_type": "invalid",
+        "case_id": 7,
+        "radio_index": 1,
+        "channel": 36,
+        "band": 2,
+        "output_pointer": "NULL_BSS",
+        "expected": {"expected_status": -4},
+        "note": "valid index/channel, bss=NULL and num_bss valid -> status -4 (invalid arguments)"
+      },
+      {
+        "name": "radio 2 num_bss NULL",
+        "case_type": "invalid",
+        "case_id": 8,
+        "radio_index": 2,
+        "channel": 37,
+        "band": 16,
+        "output_pointer": "NULL_NUM_BSS",
+        "expected": {"expected_status": -4},
+        "note": "valid index/channel, bss valid and num_bss=NULL -> status -4 (invalid arguments)"
+      }
+    ]
+    }
+  },
+  "wifi_hal_send_mgmt_frame_response": {
+    "L2 test api inputs": {
+      "provider_contract": null,
+      "processing_readback_command": null,
+      "request_command": null,
+      "monitor_interfaces": {"0": null, "1": null},
+      "response_bodies": {"authentication": "000002000000", "association": null, "reassociation": null},
+      "multi_client_macs": [],
+      "capture_duration": 10,
+      "capture_warmup": 1,
+      "recovery_timeout": 20,
+      "recovery_interval": 1,
+      "cases": [
+        {"Case_ID": 1, "kind": "authentication", "rssi": -45, "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:01"}]},
+        {"Case_ID": 2, "kind": "association", "rssi": -47, "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:09"}, {"radio_index": 1, "mac": "AA:BB:CC:DD:EE:09"}]},
+        {"Case_ID": 3, "kind": "association", "rssi": -45, "targets": []},
+        {"Case_ID": 4, "kind": "reassociation", "rssi": -40, "targets": [{"radio_index": 0, "ap_index": 0, "mac": "AA:BB:CC:DD:EE:0D"}]}
+      ]
+    },
+    "L1 test api inputs": {
+    "api": "wifi_hal_send_mgmt_frame_response",
+    "signature": "INT wifi_hal_send_mgmt_frame_response(int ap_index, int type, int status, int status_code, uint8_t *frame, uint8_t *mac, int len, int rssi)",
+    "description": "JSON-driven setter cases for test_63. frame is a hex byte string (decoded by the dispatcher into a 128-byte buffer) or NULL; mac is aa:bb:cc:dd:ee:ff or NULL. LOCAL mock policy (vendor adapter stub returns RETURN_OK unconditionally): ap_index MIN_AP_INDEX..MAX_AP_INDEX (0..23), type 0..MOCK_MGMT_FRAME_TYPE_MAX (3), status 0 reject/1 accept, status_code 0..65535, frame/mac non-NULL, mac 00:00:00:00:00:01..FF:FF:FF:FF:FF:FE, len 1..MOCK_MGMT_FRAME_MAX_LEN (128), rssi -128..0. Generated groups iterate ap_index over valid and invalid boundaries with the scenario-1 baseline inputs (scenario 3).",
+    "baseline": {
+      "ap_index": 1,
+      "type": 0,
+      "status": 0,
+      "status_code": 0,
+      "frame": "10000000",
+      "mac": "AA:BB:CC:DD:EE:FF",
+      "len": 4,
+      "rssi": -45
+    },
+    "cases": [
+      {
+        "name": "Scenario 1 accept typical client response",
+        "case_type": "valid",
+        "case_id": 1,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 4,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Scenario 1: ap_index=1,type=0,status=0,status_code=0,frame=10000000 (4 bytes),mac=clientMac,len=4,rssi=-45"
+      },
+      {
+        "name": "Typical accept status",
+        "case_type": "valid",
+        "case_id": 2,
+        "ap_index": 1,
+        "type": 1,
+        "status": 1,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 4,
+        "rssi": -50,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Typical values from the parameter table; frame {0x10,0x00,0x00,0x00}"
+      },
+      {
+        "name": "Frame length 24",
+        "case_type": "valid",
+        "case_id": 3,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "000102030405060708090a0b0c0d0e0f1011121314151617",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 24,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Mid-size buffer"
+      },
+      {
+        "name": "Frame length maximum",
+        "case_type": "valid",
+        "case_id": 4,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 128,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "len = MOCK_MGMT_FRAME_MAX_LEN (128)"
+      },
+      {
+        "name": "Frame length minimum",
+        "case_type": "valid",
+        "case_id": 5,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 1,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "len = 1"
+      },
+      {
+        "name": "Status code maximum",
+        "case_type": "valid",
+        "case_id": 6,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 65535,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "status_code upper bound 65535"
+      },
+      {
+        "name": "Type maximum",
+        "case_type": "valid",
+        "case_id": 7,
+        "ap_index": 1,
+        "type": 3,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "type = MOCK_MGMT_FRAME_TYPE_MAX (3)"
+      },
+      {
+        "name": "RSSI minimum",
+        "case_type": "valid",
+        "case_id": 8,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -128,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "rssi lower bound -128 dBm"
+      },
+      {
+        "name": "RSSI maximum",
+        "case_type": "valid",
+        "case_id": 9,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": 0,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "rssi upper bound 0 dBm"
+      },
+      {
+        "name": "MAC minimum",
+        "case_type": "valid",
+        "case_id": 10,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "00:00:00:00:00:01",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Lowest unicast MAC"
+      },
+      {
+        "name": "MAC maximum",
+        "case_type": "valid",
+        "case_id": 11,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "FF:FF:FF:FF:FF:FE",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Highest non-broadcast MAC"
+      },
+      {
+        "name": "Scenario 2 negative AP index",
+        "case_type": "invalid",
+        "case_id": 1,
+        "ap_index": -1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "User scenario 2: ap_index=-1 with otherwise valid inputs -> ERROR"
+      },
+      {
+        "name": "Type below minimum",
+        "case_type": "invalid",
+        "case_id": 2,
+        "ap_index": 1,
+        "type": -1,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "Type above maximum",
+        "case_type": "invalid",
+        "case_id": 3,
+        "ap_index": 1,
+        "type": 4,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "type > MOCK_MGMT_FRAME_TYPE_MAX"
+      },
+      {
+        "name": "Status not 0 or 1",
+        "case_type": "invalid",
+        "case_id": 4,
+        "ap_index": 1,
+        "type": 0,
+        "status": 2,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "Status code below minimum",
+        "case_type": "invalid",
+        "case_id": 5,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": -1,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "Status code above maximum",
+        "case_type": "invalid",
+        "case_id": 6,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 65536,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "NULL frame",
+        "case_type": "invalid",
+        "case_id": 7,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "NULL",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "NULL mac",
+        "case_type": "invalid",
+        "case_id": 8,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "NULL",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "All zero MAC",
+        "case_type": "invalid",
+        "case_id": 9,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "00:00:00:00:00:00",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Below 00:00:00:00:00:01"
+      },
+      {
+        "name": "Broadcast MAC",
+        "case_type": "invalid",
+        "case_id": 10,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "FF:FF:FF:FF:FF:FF",
+        "len": 100,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Above FF:FF:FF:FF:FF:FE"
+      },
+      {
+        "name": "Length zero",
+        "case_type": "invalid",
+        "case_id": 11,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 0,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "Length above maximum",
+        "case_type": "invalid",
+        "case_id": 12,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 129,
+        "rssi": -45,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "len > MOCK_MGMT_FRAME_MAX_LEN"
+      },
+      {
+        "name": "RSSI below minimum",
+        "case_type": "invalid",
+        "case_id": 13,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": -129,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      },
+      {
+        "name": "RSSI positive",
+        "case_type": "invalid",
+        "case_id": 14,
+        "ap_index": 1,
+        "type": 0,
+        "status": 0,
+        "status_code": 0,
+        "frame": "10000000",
+        "mac": "AA:BB:CC:DD:EE:FF",
+        "len": 100,
+        "rssi": 1,
+        "expected": {
+          "expected_status": -1
+        },
+        "note": "Out-of-range input must be rejected"
+      }
+    ],
+    "valid_ap_boundaries": {
+      "case_type": "valid",
+      "first_case_id": 12,
+      "ap_indices": [
+        0,
+        2,
+        8,
+        23,
+        22
+      ],
+      "expected": {
+        "expected_status": 0
+      },
+      "note": "Scenario 3: ap_index boundary iteration (min, min+1, mid, max-1, max)"
+    },
+    "invalid_ap_boundaries": {
+      "case_type": "invalid",
+      "first_case_id": 15,
+      "ap_indices": [
+        -1,
+        24,
+        25,
+        1000
+      ],
+      "expected": {
+        "expected_status": -1
+      },
+      "note": "ap_index outside MIN_AP_INDEX..MAX_AP_INDEX"
+    }
+    }
+  },
+  "wifi_hal_getHalCapability": {
+    "L2 test api inputs": [
+      {
+        "Case_ID": 1,
+        "scenario": "security",
+        "input_case_id": 1,
+        "expected_security_modes": ["Open", "WPA2-Personal", "WPA3-Personal", "WPA2-Enterprise"]
+      },
+      {
+        "Case_ID": 2,
+        "scenario": "bands",
+        "input_case_id": 1
+      },
+      {
+        "Case_ID": 3,
+        "scenario": "features",
+        "input_case_id": 1,
+        "expected_auto_channel": 1,
+        "requested_features": ["DFS", "ACS", "Band Steering", "Airtime Fairness", "OFDMA"]
+      },
+      {
+        "Case_ID": 4,
+        "scenario": "multi-radio",
+        "input_case_id": 1
+      }
+    ],
+    "L1 test api inputs": {
+    "api": "wifi_hal_getHalCapability",
+    "signature": "INT wifi_hal_getHalCapability(wifi_hal_capability_t *hal)",
+    "description": "Allocated-output and NULL-pointer getter cases for test_64. Require RETURN_OK and a complete radio table for allocated storage, and error status -4 for NULL. Device-specific capability values are not hard-coded.",
+    "cases": [
+      {
+        "name": "Valid allocated structure",
+        "case_type": "valid",
+        "case_id": 1,
+        "hal": "&halCap",
+        "output_pointer": null,
+        "expected": {
+          "expected_status": 0
+        },
+        "note": "Require RETURN_OK and structurally complete radio capabilities without assuming a DUT-specific radio count or band profile"
+      },
+      {
+        "name": "NULL capability pointer",
+        "case_type": "invalid",
+        "case_id": 1,
+        "hal": "NULL",
+        "output_pointer": "NULL",
+        "expected": {
+          "expected_status": -4
+        },
+        "note": "Explicitly call wifi_hal_getHalCapability(NULL) and require error status -4"
+      }
+    ],
+    "expected_capability": {
+      "version.major": 3,
+      "version.minor": 0,
+      "numRadios": 3,
+      "numVAPs": 24,
+      "numSSID": 24,
+      "BandSteeringSupported": 1,
+      "radiocap": [
+        {
+          "band": 1,
+          "maxNumberVAPs": 8,
+          "maxNumberSSIDs": 8,
+          "maxNumberAssociatedDevices": 128,
+          "maxBeaconRate": 600,
+          "minBeaconRate": 1,
+          "maxTransmitPower": 100,
+          "numberOfChannels": 13,
+          "numberOfOperatingClasses": 1,
+          "channelWidth": 1,
+          "mode": 1,
+          "countryCode": "IN",
+          "regDomain": 356,
+          "minTxPower": 1,
+          "maxTxPower": 100,
+          "num_channels": 13,
+          "channels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opclass": [
+            {
+              "operatingClass": 81,
+              "maxTxPower": 100,
+              "numChannels": 13
+            }
+          ]
+        },
+        {
+          "band": 2,
+          "maxNumberVAPs": 8,
+          "maxNumberSSIDs": 8,
+          "maxNumberAssociatedDevices": 128,
+          "maxBeaconRate": 600,
+          "minBeaconRate": 1,
+          "maxTransmitPower": 100,
+          "numberOfChannels": 25,
+          "numberOfOperatingClasses": 4,
+          "channelWidth": 4,
+          "mode": 1,
+          "countryCode": "IN",
+          "regDomain": 356,
+          "minTxPower": 1,
+          "maxTxPower": 100,
+          "num_channels": 25,
+          "channels": [
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            149,
+            153,
+            157,
+            161,
+            165
+          ],
+          "opclass": [
+            {
+              "operatingClass": 115,
+              "maxTxPower": 100,
+              "numChannels": 4
+            },
+            {
+              "operatingClass": 118,
+              "maxTxPower": 100,
+              "numChannels": 4
+            },
+            {
+              "operatingClass": 121,
+              "maxTxPower": 100,
+              "numChannels": 12
+            },
+            {
+              "operatingClass": 125,
+              "maxTxPower": 100,
+              "numChannels": 5
+            }
+          ]
+        },
+        {
+          "band": 16,
+          "maxNumberVAPs": 8,
+          "maxNumberSSIDs": 8,
+          "maxNumberAssociatedDevices": 128,
+          "maxBeaconRate": 600,
+          "minBeaconRate": 1,
+          "maxTransmitPower": 100,
+          "numberOfChannels": 59,
+          "numberOfOperatingClasses": 1,
+          "channelWidth": 32,
+          "mode": 1,
+          "countryCode": "IN",
+          "regDomain": 356,
+          "minTxPower": 1,
+          "maxTxPower": 100,
+          "num_channels": 59,
+          "channels": [
+            1,
+            5,
+            9,
+            13,
+            17,
+            21,
+            25,
+            29,
+            33,
+            37,
+            41,
+            45,
+            49,
+            53,
+            57,
+            61,
+            65,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            93,
+            97,
+            101,
+            105,
+            109,
+            113,
+            117,
+            121,
+            125,
+            129,
+            133,
+            137,
+            141,
+            145,
+            149,
+            153,
+            157,
+            161,
+            165,
+            169,
+            173,
+            177,
+            181,
+            185,
+            189,
+            193,
+            197,
+            201,
+            205,
+            209,
+            213,
+            217,
+            221,
+            225,
+            229,
+            233
+          ],
+          "opclass": [
+            {
+              "operatingClass": 131,
+              "maxTxPower": 100,
+              "numChannels": 59
+            }
+          ]
+        }
+      ]
+    },
+    "ranges": {
+      "numRadios": [
+        1,
+        3
+      ],
+      "numVAPs": [
+        1,
+        24
+      ],
+      "numSSID": [
+        1,
+        24
+      ],
+      "BandSteeringSupported": [
+        0,
+        1
+      ],
+      "radiocap": {
+        "band": [
+          1,
+          32
+        ],
+        "maxNumberVAPs": [
+          1,
+          8
+        ],
+        "maxNumberSSIDs": [
+          1,
+          8
+        ],
+        "maxNumberAssociatedDevices": [
+          1,
+          4294967295
+        ],
+        "maxBeaconRate": [
+          1,
+          4294967295
+        ],
+        "minBeaconRate": [
+          1,
+          4294967295
+        ],
+        "maxTransmitPower": [
+          0,
+          100
+        ],
+        "numberOfChannels": [
+          1,
+          64
+        ],
+        "numberOfOperatingClasses": [
+          1,
+          4
+        ],
+        "channelWidth": [
+          1,
+          32
+        ],
+        "mode": [
+          0,
+          4294967295
+        ],
+        "regDomain": [
+          0,
+          4294967295
+        ],
+        "minTxPower": [
+          0,
+          100
+        ],
+        "maxTxPower": [
+          0,
+          100
+        ],
+        "num_channels": [
+          1,
+          64
+        ],
+        "channel": [
+          1,
+          233
+        ],
+        "opclass.operatingClass": [
+          1,
+          255
+        ],
+        "opclass.maxTxPower": [
+          0,
+          100
+        ],
+        "opclass.numChannels": [
+          1,
+          64
+        ]
+      }
+    },
+    "expected_dut_capability": {
+      "version": "3.0",
+      "num_radios": 3
+    }
+    }
+  }
+}
